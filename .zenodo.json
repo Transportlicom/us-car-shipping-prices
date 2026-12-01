@@ -20,9 +20,9 @@
   "FMCSA brokers",
   "United States"
  ],
- "version": "2026.11",
+ "version": "2026.12",
  "language": "eng",
- "publication_date": "2026-11-22",
+ "publication_date": "2026-12-01",
  "related_identifiers": [
   {
    "identifier": "https://huggingface.co/datasets/Transportli/us-car-shipping-prices",
